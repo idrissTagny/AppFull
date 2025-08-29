@@ -1,0 +1,33 @@
+POST http://127.0.0.1:8000/api/transactions/
+Content-Type: application/json
+
+{
+    "text" : "argent perdu",
+    "amount": -5000.00
+}
+
+###
+GET http://127.0.0.1:8000/api/transactions/
+
+###
+
+DELETE http://127.0.0.1:8000/api/transactions/f754811c-307a-482f-ba3e-2c375e1cae29
+
+
+###
+PUT  http://127.0.0.1:8000/api/transactions/3dd47e23-5403-4a6b-90eb-26546e42e777
+Content-Type: application/json
+
+{
+    "text" : "achat des jean octobre",
+    "amount": 15000.00
+}
+
+###
+PATCH  http://127.0.0.1:8000/api/transactions/ddac1170-a24c-4916-a1d6-cfe7407df2a2
+Content-Type: application/json
+
+{
+    
+    "amount": 5000.00
+}
